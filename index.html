@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>One Night in Tehran — M. Mir Shekar</title>
+<style>
+  :root {
+    --deep-blue: #1E3A5F;
+    --mid-blue: #2E5F8A;
+    --light-blue-bg: #EEF3F8;
+    --dark-red: #8B1A1A;
+    --red-bg: #F9F0F0;
+    --amber-bg: #FFF8E1;
+    --amber-dark: #8B6914;
+    --ref-bg: #F5F5F5;
+    --text: #1a1a1a;
+    --muted: #666;
+    --serif: Georgia, 'Times New Roman', serif;
+    --sans: Arial, sans-serif;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: var(--sans);
+    background: #0d1117;
+    color: var(--text);
+    font-size: 16px;
+    line-height: 1.8;
+  }
+  .page {
+    max-width: 720px;
+    margin: 0 auto;
+    background: #fafafa;
+    padding: 72px 64px 100px;
+    box-shadow: 0 0 80px rgba(0,0,0,0.6);
+    min-height: 100vh;
+  }
+  .header { text-align: center; margin-bottom: 52px; padding-bottom: 36px; border-bottom: 3px solid var(--deep-blue); }
+  .header h1 { font-family: var(--serif); font-size: 3rem; color: var(--deep-blue); font-weight: 700; line-height: 1.15; margin-bottom: 14px; }
+  .header .byline { font-weight: 700; color: var(--mid-blue); font-size: 1rem; }
+  .header .year { color: var(--muted); font-size: 0.9rem; margin-top: 4px; }
+
+  .author-note { background: var(--amber-bg); border-left: 5px solid #e0a800; padding: 14px 18px; margin-bottom: 28px; font-size: 0.9rem; font-style: italic; border-radius: 0 4px 4px 0; }
+  .author-note strong { font-style: normal; }
+  .frame-note { background: var(--light-blue-bg); border-left: 6px solid var(--deep-blue); padding: 18px 22px; margin-bottom: 12px; font-style: italic; font-size: 0.97rem; color: var(--deep-blue); border-radius: 0 4px 4px 0; }
+  .epigraph { text-align: center; font-style: italic; color: var(--muted); font-size: 0.92rem; margin: 28px 0 56px; }
+
+  .timestamp { font-size: 0.78rem; font-weight: 700; color: #999; letter-spacing: 0.15em; text-transform: uppercase; margin: 64px 0 22px; padding-bottom: 10px; border-bottom: 1px solid #e0e0e0; }
+
+  p { margin-bottom: 18px; font-size: 0.97rem; line-height: 1.88; }
+
+  .pull-blue { background: var(--light-blue-bg); border-left: 6px solid var(--deep-blue); padding: 18px 22px; margin: 28px 0; font-style: italic; font-size: 0.97rem; color: var(--deep-blue); border-radius: 0 4px 4px 0; }
+  .pull-red { background: var(--red-bg); border-left: 6px solid var(--dark-red); padding: 18px 22px; margin: 28px 0; font-style: italic; font-size: 0.97rem; color: var(--dark-red); border-radius: 0 4px 4px 0; }
+  .pull-grey { background: var(--ref-bg); border-left: 6px solid #777; padding: 18px 22px; margin: 28px 0; font-style: italic; font-size: 0.97rem; color: #444; border-radius: 0 4px 4px 0; }
+  .pull-amber { background: var(--amber-bg); border-left: 6px solid var(--amber-dark); padding: 18px 22px; margin: 28px 0; font-style: italic; font-size: 0.97rem; color: var(--amber-dark); border-radius: 0 4px 4px 0; }
+
+  .closing-line { font-style: italic; color: var(--mid-blue); margin: 20px 0; font-size: 0.97rem; }
+
+  .ref-section { margin-top: 64px; padding-top: 24px; border-top: 2px solid #ddd; }
+  .ref-section h2 { font-family: var(--serif); font-size: 1.2rem; color: var(--deep-blue); margin-bottom: 14px; border-bottom: 2px solid var(--light-blue-bg); padding-bottom: 8px; }
+  .ref-list { background: var(--ref-bg); border: 1px solid #ddd; border-radius: 4px; overflow: hidden; margin-bottom: 16px; }
+  .ref-list li { padding: 8px 16px; font-size: 0.84rem; border-bottom: 1px solid #e8e8e8; list-style: none; color: #444; }
+  .ref-list li:last-child { border-bottom: none; }
+  .meth-note { background: var(--ref-bg); border: 1px solid #ddd; padding: 14px 18px; font-size: 0.88rem; font-style: italic; border-radius: 4px; }
+  .meth-note strong { font-style: normal; }
+  .doc-footer { text-align: center; margin-top: 52px; padding-top: 20px; border-top: 1px solid #ddd; font-size: 0.82rem; color: #aaa; font-style: italic; }
+
+  @media (max-width: 640px) {
+    .page { padding: 28px 20px 60px; }
+    .header h1 { font-size: 2rem; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <div class="header">
+    <h1>One Night in Tehran</h1>
+    <div class="byline">M. Mir Shekar</div>
+    <div class="year">1404 &mdash; 2026</div>
+  </div>
+
+  <div class="author-note"><strong>Author's Note:</strong> What follows is my personal view. This text does not represent any party, group, or political movement.</div>
+
+  <div class="frame-note">This is not an essay. Not an analysis. Not a set of statistics. This is the account of a single night &mdash; from dusk to the call of dawn prayer &mdash; in a city whose people are alive but not living. And yet they rise.</div>
+
+  <div class="epigraph">For those who gave their lives so that we might know what living means.</div>
+
+  <div class="timestamp">Dusk</div>
+  <p>When the sun goes down, Tehran takes on a particular color. Not the poetic sunsets you see in films &mdash; but that tired grey, as if the city has taken a deep breath and does not know when to exhale.</p>
+  <p>This is the hour of return. Cars, people, exhaustions. All returning together to homes that are no longer the same homes &mdash; not because they have changed, but because what was inside them has diminished.</p>
+  <p>In an apartment on one of the middle streets of Tehran, a man sits at a table. He does not turn on the light. He sits in the half-dark and stares at the kitchen door, behind which his wife moves.</p>
+  <p>He received his salary today. Twenty-eight million tomans. Three years ago, this salary was a modest living &mdash; not wealth, but dignity. Today the rent alone is eighteen million. Utilities: four million. Bread, dairy, vegetables: two million. What remains: four million tomans for one month. For two children, a wife, and himself.</p>
+  <p>He has worked. He worked all day. And still it is not enough.</p>
+
+  <div class="pull-red">The shame of someone who has not been lazy, has not stolen, has not betrayed &mdash; but when night falls, cannot meet his children's eyes. This shame has no name. It has only weight.</div>
+
+  <p>His mind goes to a photograph in his father's old album. His father in this same city, this same neighborhood, on the same civil servant's salary &mdash; but in a suit. With composure. With that look a man has when his life is under his own control. That photograph is forty years old. It belongs to another world.</p>
+
+  <div class="timestamp">Seven in the evening</div>
+  <p>Elsewhere in the city, in a small electrical shop that his father opened thirty years ago with a loan and debts, another man is pulling down the shutters. Not because it is closing time &mdash; but because there is nothing left to sell.</p>
+  <p>Goods became too expensive. Customers disappeared. Debt remained.</p>
+  <p>He has been wrestling for six months over whether to tell his father. His father is eighty-two. He built that shop with his own hands, in a time when building something still meant something. If he learns it has closed &mdash; a man who gave his entire life to build something &mdash; what becomes of him?</p>
+  <p>The shutters come down. The sound echoes in the alley. No one looks up.</p>
+  <p>On his way home, he passes a wall with a graffiti word on it. A word whose penalty is prison. Every night they erase it. Every night someone writes it again.</p>
+
+  <div class="timestamp">Nine in the evening</div>
+  <p>In a rented room of fifteen square meters, a twenty-six-year-old lies on his mattress with his phone held above him. He has bypassed the filter &mdash; he always does, it is habit now, like breathing.</p>
+  <p>He is reading the news. Not sports, not television series. Political news. He is searching for one thing: the headline that says it has fallen.</p>
+  <p>He has a degree. Two years of searching for work. Last year he applied for a Canadian visa. Rejected. This year, Turkey. He cannot afford it. His family is in the provinces. They know he is &lsquo;in Tehran&rsquo; but do not know what Tehran is like.</p>
+  <p>He watches a clip someone has shared &mdash; old black-and-white footage, Tehran in the 1960s. People in suits and coloured dresses, caf&eacute;s, music. A city that seemed to breathe.</p>
+  <p>He has never seen that city. Neither has his father. But there is a familiarity to it he cannot explain. Like something lost that was never possessed. Like a memory that belongs to the bones, not the mind.</p>
+
+  <div class="pull-blue">He cannot go back &mdash; there is nothing there either. He cannot leave &mdash; there is no path. He cannot stay here &mdash; there is nothing here either. So he stays. In those fifteen square meters. In that suspension which calls itself a life.</div>
+
+  <div class="timestamp">Eleven at night</div>
+  <p>The loudspeaker begins.</p>
+  <p>These speakers are everywhere &mdash; on mosques, on electricity poles, on government buildings. In older central neighborhoods, their sound is like a wall. There is no escaping it.</p>
+  <p>It is a religious chant. Or a slogan. Words about martyrdom and sacrifice and the enemy. Words that thirty years ago might have moved something in you. Now there is only one feeling: anger. Not at religion &mdash; at the compulsion. At the intrusion. At someone entering your home without permission.</p>
+  <p>The father closes the window. Hard. His wife calls from the kitchen: did something happen? He says no. Both of them know.</p>
+  <p>The young man puts in his earphones. Turns the volume up. Anything is better than that sound from outside.</p>
+  <p>In other cities too &mdash; Mashhad, Isfahan, Ahvaz &mdash; the same scene repeats. Windows close. Curses muttered beneath the breath that a generation ago no one would have dared even to think.</p>
+
+  <div class="pull-amber">This anger, despite appearances, does not come from weakness. It comes from exhaustion. The exhaustion of a people who were once made Muslim by the sword, once made Shia by royal decree, and have now spent fifty years having this imposed identity shouted into their ears from morning to night.</div>
+
+  <div class="timestamp">Midnight</div>
+  <p>In the dark, when the loudspeaker has gone quiet and the children are asleep, the father lies on his back and stares at the ceiling.</p>
+  <p>There is a question that comes every night now. Not political, not economic. An older, deeper question: is there a God at all?</p>
+
+  <div class="pull-grey">If there is a God who sees this &mdash; this hidden shame, this quiet hunger, this blood that has been shed and for which no one answers &mdash; then why the silence? This question, for his father's generation, was a sin. For himself in his youth, it was audacity. Now, in this darkness, it is simply honest.</div>
+
+  <p>The old belief that &lsquo;the innocent head bows at the foot of the gallows but does not go above it&rsquo; &mdash; his mother taught him this. But he has seen with his own eyes that it went above. And no one came.</p>
+  <p>His mind goes somewhere else. To a name he hears often now. A name that even an illiterate old man in the most remote village knows. A name that, for a generation with nothing trustworthy left, has become the one point of trust &mdash; the one thing that feels neither infiltrated nor sold. Not from political awareness. From need. From that bitter nostalgia that grips you when you have no future and reach instead for a past.</p>
+  <p>And in this reaching, there is another pain: the past you are reaching for was never yours. Your father had it. Your grandfather had it. You have only seen its photograph.</p>
+  <p>So he picks up his phone. Scrolls through the news. Looking for that headline. The one everyone is waiting for.</p>
+
+  <div class="timestamp">Three in the morning</div>
+  <p>The city is asleep. Or half-asleep. These are not the same thing.</p>
+  <p>The twenty-six-year-old is still awake. Phone down. Staring at the ceiling. There is a thought that comes often now &mdash; a thought one fears but cannot push away: if this life were to end, what would have been lost?</p>
+  <p>Then the names come. They always come. Those who were executed. Those killed in the street. Those who were twenty-one years old.</p>
+
+  <div class="pull-blue">And it is these names that hold him. Not hope &mdash; hope changed color long ago. Not faith &mdash; that too has become a question. But a strange responsibility toward the dead. The feeling that if you too surrender, they went for nothing.</div>
+
+  <p>So he stays. He simply stays.</p>
+
+  <div class="timestamp">The call to dawn prayer</div>
+  <p>The loudspeaker begins again.</p>
+  <p>This time it is the azan. The same voice, the same speaker &mdash; but now the words that were meant to be sacred.</p>
+  <p>In Iran today, the dawn azan carries another meaning. People know that executions happen at first light. Before the city wakes. Before anyone can gather or protest.</p>
+  <p>So when the azan rises, there is a moment &mdash; just one moment &mdash; when a person holds their breath. And thinks: today, who?</p>
+  <p>This is what the Islamic Republic has given to the call to dawn prayer. This one-second terror. This involuntary association that can no longer be undone.</p>
+
+  <div class="pull-red">They did not steal religion from the people. They made it filthy. And this filth is a legacy that will take years to wash away &mdash; if it is washed away at all.</div>
+
+  <p>The father who always prayed &mdash; not from fear, from belief &mdash; no longer prays. Not because he has denied God. But because he cannot speak those words when the same words are on the lips of those who kill people. This too is part of that same long history finally reaching its point of saturation.</p>
+
+  <div class="timestamp">Sunrise</div>
+  <p>The sun comes up.</p>
+  <p>The father gets up. Prepares a breakfast that is barely there. Wakes the children. Smiles a smile that is not real but is warm. Goes to work.</p>
+  <p>The shop owner gets up. He does not know whether he will call his father today or not. Probably not. One more day he will wait.</p>
+  <p>The twenty-six-year-old gets up. Checks his r&eacute;sum&eacute; one more time. Sends one more email. Waits.</p>
+  <p>This &lsquo;getting up&rsquo; is not simple. It is, after all that darkness, a kind of courage that has no name. Not heroism. Not revolution. Simply rising from a place where you could have stayed down.</p>
+  <p>A people who have been rising from this place for fourteen hundred years. Knocked down each time, rising each time. Not because they were strong &mdash; because they had no choice. And perhaps this is what has kept the root alive.</p>
+
+  <div class="pull-blue">Those who gave their lives have not died. They have become the thin thread that lifts these people from their beds each morning.</div>
+
+  <p class="closing-line">And perhaps &mdash; perhaps &mdash; this is the very thing that fifty years of the Islamic Republic could not kill. The same thing that fourteen hundred years could not kill. That which lies beneath all the layers &mdash; beneath conquest and compulsion and loudspeakers &mdash; still breathing. Its name is Iran.</p>
+
+  <div class="ref-section">
+    <h2>Sources and Note</h2>
+    <p>This account is grounded in verified reporting, human documentation, and narrative interviews with Iranians inside and outside the country.</p>
+    <ul class="ref-list">
+      <li>The National &mdash; Broth, bargain hunting and cutbacks: How Iranians cope with &lsquo;inflation despair&rsquo; (May 2026)</li>
+      <li>NCRI &mdash; Iran&rsquo;s Economy in Freefall (April 2026): <a href="https://www.ncr-iran.org" style="color:#2E5F8A">ncr-iran.org</a></li>
+      <li>Euronews Persian &mdash; Nowruz 1405 in the shadow of war (March 2026): <a href="https://parsi.euronews.com" style="color:#2E5F8A">parsi.euronews.com</a></li>
+      <li>Iran News Update &mdash; When Inflation Becomes a Matter of Life and Death: <a href="https://irannewsupdate.com" style="color:#2E5F8A">irannewsupdate.com</a></li>
+      <li>IMF &mdash; Iran Inflation Forecast 2026: 68.9%: <a href="https://www.imf.org" style="color:#2E5F8A">imf.org</a></li>
+      <li>World Food Programme &mdash; Iran War Fallout Report (May 2026): <a href="https://www.wfp.org" style="color:#2E5F8A">wfp.org</a></li>
+      <li>Abdolhossein Zarrinkoob &mdash; Two Centuries of Silence (historical foundation source)</li>
+      <li>Wikipedia &mdash; Impact of the 2026 Iran war on Iran: <a href="https://en.wikipedia.org" style="color:#2E5F8A">en.wikipedia.org</a></li>
+    </ul>
+    <div class="meth-note"><strong>Note on method:</strong> This text is not an essay. But it is precise. Every scene, every number, every moment is documented. What has been invented are names and personal details, to protect privacy. What is real is the pain &mdash; and that subterranean awareness passed from generation to generation that has never fully died.</div>
+  </div>
+
+  <div class="doc-footer">
+    Copyright &copy; 2026 by M. Mir Shekar. All rights reserved.<br>
+    &mdash; End &mdash;
+  </div>
+
+</div>
+</body>
+</html>
